@@ -16,11 +16,13 @@ https://github.com/geoman-io/leaflet-geoman/issues/580
 
 https://github.com/geoman-io/leaflet-geoman/issues/584 --> Add new controler copy function
 
-MarkerCluster:
-https://github.com/geoman-io/leaflet-geoman/issues/316
-
 https://github.com/geoman-io/leaflet-geoman/issues/589
 
 https://github.com/geoman-io/leaflet-geoman/issues/605
 
 https://github.com/geoman-io/leaflet-geoman/issues/660
+
+
+MarkerCluster:
+
+https://github.com/geoman-io/leaflet-geoman/issues/316
