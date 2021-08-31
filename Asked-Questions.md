@@ -1,6 +1,7 @@
 https://github.com/geoman-io/leaflet-geoman/issues/413
 
 React: https://codesandbox.io/s/angry-babbage-cns52?file=/src/App.tsx thx to @jeppe-style
+Reacht without TypeScript: https://codesandbox.io/s/394eq
 
 https://github.com/geoman-io/leaflet-geoman/issues/431
 
